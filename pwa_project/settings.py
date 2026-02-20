@@ -28,7 +28,7 @@ DEBUG = True
 
 ALLOWED_HOSTS = ['127.0.0.1', 'localhost']
 
-SITE_ID = 1
+SITE_ID = 4
 
 AUTHENTICATION_BACKENDS = (
     'django.contrib.auth.backends.ModelBackend',
@@ -39,7 +39,7 @@ SESSION_COOKIE_AGE = 1209600  # Two weeks
 SESSION_SAVE_EVERY_REQUEST = True  # Save session with each request
  
 # Application definition
-SOCIALACCOUNT_PROVIDERS = {
+SSOCIALACCOUNT_PROVIDERS = {
     'github': {
         'SCOPE': ['read:user', 'user:email'],
     },
